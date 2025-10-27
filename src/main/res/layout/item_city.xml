@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- City name -->
+    <TextView
+        android:id="@+id/tvCityName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Chicago"
+        android:textSize="18sp"
+        android:textColor="@color/black" />
+
+    <!-- View Weather -->
+    <ImageButton
+        android:id="@+id/btnViewWeather"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_compass"
+        android:contentDescription="View Weather"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:layout_marginEnd="8dp"
+        app:tint="@color/purple_500" />
+
+    <!-- View Map -->
+    <ImageButton
+        android:id="@+id/btnViewMap"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_mapmode"
+        android:contentDescription="View Map"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:layout_marginEnd="8dp"
+        app:tint="@color/teal_700" />
+
+    <!-- Delete -->
+    <ImageButton
+        android:id="@+id/btnDeleteCity"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:contentDescription="Delete"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        app:tint="@android:color/holo_red_dark" />
+
+</LinearLayout>
